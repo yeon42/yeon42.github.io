@@ -188,7 +188,7 @@ Forty-Third International Conference on Machine Learning (ICML 2026)
 ## **Awards and Honors**
 
 **HY-IAA Outstanding AI Research Award**<br>
-Hanyang University, 2026
+Hanyang University — Dec 2026
 
 **AI Seoul Tech Scholarship**  
 Seoul Future Foundation — 2025
