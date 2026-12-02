@@ -169,7 +169,7 @@ AI Bootcamp for Hyundai Motors — 2025
 
 **Same Semantics, Different Outcome: On the Modality Robustness of Multimodal LLMs under Knowledge Conflict**<br>
 Global Information and Telecommunication Workshop (GITW 2026)<br>
-Tokyo, Japan · December 2026
+Tokyo, Japan · Dec. 2026
 
 ---
 
