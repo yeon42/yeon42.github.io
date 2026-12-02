@@ -165,6 +165,14 @@ AI Bootcamp for Hyundai Motors — 2025
 
 ---
 
+## **Talks**
+
+**Same Semantics, Different Outcome: On the Modality Robustness of Multimodal LLMs under Knowledge Conflict**<br>
+Global Information and Telecommunication Workshop (GITW 2026)<br>
+Tokyo, Japan · December 2026
+
+---
+
 ## **Academic Services**
 
 <span class="profile-role">Reviewer</span><br>
@@ -178,6 +186,9 @@ Forty-Third International Conference on Machine Learning (ICML 2026)
 ---
 
 ## **Awards and Honors**
+
+**HY-IAA Outstanding AI Research Award**<br>
+Hanyang University, 2026
 
 **AI Seoul Tech Scholarship**  
 Seoul Future Foundation — 2025
